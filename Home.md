@@ -1,1 +1,11 @@
-Welcome to the puremvc-haxe-multicore-framework wiki!
+## [PureMVC](http://puremvc.github.com/) Haxe MultiCore Framework
+PureMVC is a lightweight framework for creating applications based upon the classic Model-View-Controller design meta-pattern. This is a Haxe port of the AS3 reference implementation of the MultiCore Version. It supports modular programming through the use of Multiton Core actors. 
+
+* [API Docs](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/Haxe/multicore/docs&desc=PureMVC%20API%20Docs:%20PureMVC%20MultiCore%20for%20Haxe)
+* [Discussion](http://forums.puremvc.org/index.php?board=57.0)
+
+## Status
+Production - [Version 1.1](https://github.com/PureMVC/puremvc-haxe-multicore-framework/blob/master/version.txt)
+
+## Platforms / Technologies
+* [haxe](http://en.wikipedia.org/wiki/haxe)
