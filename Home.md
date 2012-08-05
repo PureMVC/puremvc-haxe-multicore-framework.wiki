@@ -5,7 +5,16 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 * [Discussion](http://forums.puremvc.org/index.php?board=57.0)
 
 ## Status
-Production - [Version 1.1](https://github.com/PureMVC/puremvc-haxe-multicore-framework/blob/master/version.txt)
+Production - [Version 1.2](https://github.com/PureMVC/puremvc-haxe-multicore-framework/blob/master/version.txt)
 
 ## Platforms / Technologies
 * [haxe](http://en.wikipedia.org/wiki/haxe)
+
+Utilities...
+ AsyncCommand
+ AsyncStub
+ Pipes
+ StateMachine
+ Undo
+Demos...
+ Stop Watch
