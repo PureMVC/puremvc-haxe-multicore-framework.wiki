@@ -13,7 +13,7 @@ Production - [Version 1.2](https://github.com/PureMVC/puremvc-haxe-multicore-fra
 ## Utilities
 * [Async Command](https://github.com/PureMVC/puremvc-haxe-util-asynccommand/wiki)
 * [Async Stub](https://github.com/PureMVC/puremvc-haxe-util-async-stub/wiki)
-* [Pipes](https://github.com/PureMVC/puremvc-haxe-util-pipes-stub/wiki)
+* [Pipes](https://github.com/PureMVC/puremvc-haxe-util-pipes/wiki)
 * [State Machine](https://github.com/PureMVC/puremvc-haxe-util-statemachine/wiki)
 * [Undo](https://github.com/PureMVC/puremvc-haxe-util-statemachine/wiki)
 
