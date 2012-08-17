@@ -3,9 +3,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 
 * [API Docs](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/Haxe/multicore/docs&desc=PureMVC%20API%20Docs:%20PureMVC%20MultiCore%20for%20Haxe)
 * [Discussion](http://forums.puremvc.org/index.php?board=57.0)
-
-## Status
-Production - [Version 1.2](https://github.com/PureMVC/puremvc-haxe-multicore-framework/blob/master/version.txt)
+* [Overview Presentation](http://puremvc.tv/#P002)
 
 ## Demos
 * [Stop Watch](https://github.com/PureMVC/puremvc-haxe-demo-xinf-stopwatch/wiki)
@@ -16,6 +14,9 @@ Production - [Version 1.2](https://github.com/PureMVC/puremvc-haxe-multicore-fra
 * [Pipes](https://github.com/PureMVC/puremvc-haxe-util-pipes/wiki)
 * [State Machine](https://github.com/PureMVC/puremvc-haxe-util-statemachine/wiki)
 * [Undo](https://github.com/PureMVC/puremvc-haxe-util-statemachine/wiki)
+
+## Status
+Production - [Version 1.2](https://github.com/PureMVC/puremvc-haxe-multicore-framework/blob/master/version.txt)
 
 ## Platforms / Technologies
 * [haxe](http://en.wikipedia.org/wiki/haxe)
